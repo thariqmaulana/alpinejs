@@ -9,16 +9,16 @@
   @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body>
-  <header>
+<body class="bg-gray-100 text-center">
+  {{-- <header>
     Header
-  </header>
+  </header> --}}
   <main>
     @yield('content')
   </main>
-  <footer>
+  {{-- <footer>
     Footer
-  </footer>
+  </footer> --}}
 </body>
 
 </html>
